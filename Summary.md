@@ -6,7 +6,7 @@ Filter Explorer application demonstrates some of the image editing capabilities 
 
 Version 1.1. deploys renewed visual appearance, but no functional changes compared to version 1.0.
 
-## Compatibility
+### Compatibility
 
 Compatible with Windows Phone 8, tested on Nokia Lumia 925 and Nokia Lumia 620.
 
