@@ -1,4 +1,4 @@
-Filter Explorer application demonstrates some of the image editing capabilities and performance of the Nokia Imaging SDK by allowing the user to apply a number of filter layers to existing or newly captured photos.
+Filter Explorer application demonstrates some of the image editing capabilities and performance of the Imaging SDK by allowing the user to apply a number of filter layers to existing or newly captured photos.
 
 ## Getting started
 
@@ -20,11 +20,6 @@ Filter Explorer opens up into a mosaic style photo stream of user's Camera Roll 
 
 Selecting a photo directly from the stream or by using the gallery picker or camera capture button takes the user to the main photo editing page. On this page tapping on the plus sign takes the user to a filter selection page. Selecting a filter takes the user back to the main photo editing page with the newly selected filter applied to the photo. Multiple filters can be stacked on top of each other again by tapping on the plus sign, and the "Applied filters" indicator in the top of the screen displays the currently applied filters.
 
-[[Image(/files/screenshots/filterexplorer_stream.png, 200px)]]
-[[Image(/files/screenshots/filterexplorer_original.png, 200px)]]
-[[Image(/files/screenshots/filterexplorer_filters.png, 200px)]]
-[[Image(/files/screenshots/filterexplorer_filtered.png, 200px)]]
-
 Version 1.1. deploys renewed visual appearance (new green theme), but no functional changes compared to version 1.0. 
 
 ## Implementation
@@ -33,7 +28,7 @@ Version 1.1. deploys renewed visual appearance (new green theme), but no functio
 
 Here's a class diagram showing the overall structure of the application. Notice that only the most relevant attributes, methods and relations are depicted here.
 
-[[Image(/files/documentation/architecture.png)]]
+![Architecture](https://raw.githubusercontent.com/Microsoft/filter-explorer/master/FilterExplorerWP/doc/architecture.png)
 
 ### User interface
 
