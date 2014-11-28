@@ -40,7 +40,7 @@ User interface (`Pages` namespace):
 
 Application data model (`Models` namespace):
  * `PhotoModel` is the main model for a image editing session. It holds the image data, an editing session and the filters that have been applied to the image.
- * `FilterModel` represents one filter in Filter Explorer. Notice that one Filter Explorer application filter may consist of many Nokia Imaging SDK `IFilters`.
+ * `FilterModel` represents one filter in Filter Explorer. Notice that one Filter Explorer application filter may consist of many Imaging SDK `IFilters`.
  * `FiltersModel` represents a collection of Filter Explorer application specific filters (of type `FilterModel`).
  * `StreamItemModel` represents a single photo in the photo stream.
 
@@ -48,7 +48,7 @@ Application data model (`Models` namespace):
 
 ### Initiating editing session
 
-Initiating an editing session happens by instantiating a Nokia Imaging SDK `EditingSession` with an image data buffer.
+Initiating an editing session happens by instantiating a Imaging SDK `EditingSession` with an image data buffer.
 
 ```c#
 using Nokia.Graphics;
